@@ -9,6 +9,13 @@
 2. Into that folder, clone the [database repository](https://github.com/daisy/epubtest-db) (no need to fork it, for the time being)
 3. Fork the [main repository](https://github.com/daisy/epubtest-site) and clone it, too
 
+The rest of these instructions assume your local folder structure is:
+* `epubtest.org`
+* `epubtest.org/epubtest-db`: the database repo
+* `epubtest.org/epubtest-site`: the main repo
+
+Another note, the scripts referenced are set up for bash environments (mac/linux/cygwin).  
+
 ## Running setup
 
 1. From `epubtest.org/epubtest-db/setup-testdb`, run the script `run-to-init-testdb.sh`
