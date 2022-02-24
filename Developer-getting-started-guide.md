@@ -14,7 +14,7 @@ The rest of these instructions assume your local folder structure is:
 * `epubtest.org/epubtest-db`: the database repo
 * `epubtest.org/epubtest-site`: the main repo
 
-Another note, the scripts referenced are set up for bash environments (mac/linux/cygwin).  
+Another note, the scripts referenced below are set up for bash environments (mac/linux/cygwin).  
 
 ## Running setup
 
