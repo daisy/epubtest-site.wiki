@@ -42,9 +42,9 @@ This will start the site with the data from the test database. You can access th
 
 If you are not logged in, you'll see just the public-facing pages. 
 
-If you are logged in as a user, you'll see the user pages, which include adding test results for anything you've been assigned.
+If you are logged in as a user, you'll be able to access the user pages "Dashboard" and "Profile". From Dashboard, you may add test results for anything you've been assigned by an admin.
 
-And, if you are logged in as an admin, you'll see the admin view, which lets you manage all the testing that's going on, including creating new testing environments (reading system + assistive tech + OS) and assigning tasks to users.
+And, if you are logged in as an admin, in addition to the user pages, you'll see the "Admin" page, which lets you manage all the testing that's going on, including creating new testing environments (reading system + assistive tech + OS) and assigning testing tasks to users.
 
 You can use these logins for testing locally:
 * `admin@example.com` / `password` for an ADMIN account
@@ -52,7 +52,7 @@ You can use these logins for testing locally:
 
 ## Making changes
 
-The UI files are in `epubtest.org/epubtest-site/src/pages` and consists of a series of server-side nunjucks templates plus CSS and a little javascript (esp for the data tables). 
+The UI files are in `epubtest.org/epubtest-site/src/pages` and consist of a series of server-side nunjucks templates plus CSS and a little javascript (esp for the data tables). 
 
 You can push any changes by making a branch for your feature or change on your fork, and then submitting a PR. 
 
