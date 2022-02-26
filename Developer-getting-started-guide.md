@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-* A fairly recent version of [Node JS](https://nodejs.org/en/)
+* A fairly recent version of [Node JS](https://nodejs.org/en/) (v 14.4 or higher)
 * PostgreSQL 11. I like the [PostgresApp for Mac](https://postgresapp.com/)
 
 ## Getting the sources
