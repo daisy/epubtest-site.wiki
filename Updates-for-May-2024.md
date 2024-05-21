@@ -1,6 +1,8 @@
 ## Updates
 
 * Redesign and streamline user dashboard; also speed up loading
+* Per-test book results pages summarizes the pass rate for each test as well as showing per testing environment details
+* More URLs organized by topic and then version e.g. /test-books/basic-functionality/2.0.0
 * New administrator results management pages to see more easily the status of results within a topic
 * Bugfix related to deleting testing environments
 * Persist table view options across back/forward navigation
