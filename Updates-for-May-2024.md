@@ -1,6 +1,7 @@
 ## Updates
 
 * Redesign and streamline user dashboard; also speed up loading
+* New administrator results management pages to see more easily the status of results within a topic
 * Bugfix related to deleting testing environments
 * Persist table view options across back/forward navigation
 * Send an email to the administrative address when a user requests to publish their results
